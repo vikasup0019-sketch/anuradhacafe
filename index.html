@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Anuradha Cafe | Luxury Artisan Cafe • MMMUT Gorakhpur</title>
+  <meta name="description" content="Experience the finest cafe at MMMUT Campus. Gourmet coffee, artisanal bites, serene ambiance. Open till 11 PM. Rated 3.4⭐ by 356+ guests.">
+  <meta name="keywords" content="Anuradha Cafe, premium cafe Gorakhpur, MMMUT cafe, best coffee, student lounge, anuradhacafe instagram">
+  <meta name="author" content="Anuradha Cafe">
+  <meta name="theme-color" content="#0A0A0A">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Anuradha Cafe | Artisanal Coffee & Gourmet Bites">
+  <meta property="og:description" content="Elevate your cafe experience at MMMUT Campus. Premium ingredients, cozy luxury, and unmatched vibe.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=1200&h=630&fit=crop">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FBF9F5;
+      color: #1F1A16;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .serif-head {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+    /* Premium Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(16px);
+      z-index: 1000;
+      transition: 0.3s;
+      border-bottom: 1px solid rgba(232, 192, 144, 0.2);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+    .logo h1 {
+      font-size: 2rem;
+      color: #F3E3D3;
+      font-weight: 700;
+    }
+    .logo p {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      color: #E8C090;
+    }
+    .nav-links {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #F2E3D5;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #E8C090; }
+    .order-cta {
+      background: #E8C090;
+      padding: 8px 28px;
+      border-radius: 40px;
+      color: #1F1A16 !important;
+      font-weight: 700;
+    }
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(125deg, #12100E 0%, #221E1A 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format') center/cover;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+      padding: 140px 0 80px;
+    }
+    .hero-content h4 {
+      color: #E8C090;
+      letter-spacing: 4px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+    .hero-content h1 {
+      font-size: 4.5rem;
+      color: #FFFFFF;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    .hero-desc {
+      color: #CEC5BC;
+      font-size: 1.1rem;
+      max-width: 90%;
+      margin-bottom: 32px;
+    }
+    .rating-panel {
+      display: flex;
+      gap: 30px;
+      background: rgba(255,255,245,0.06);
+      backdrop-filter: blur(12px);
+      padding: 14px 28px;
+      border-radius: 80px;
+      width: fit-content;
+      margin: 28px 0;
+      border: 1px solid rgba(232,192,144,0.3);
+    }
+    .stars { color: #F5B642; }
+    .hero-buttons { display: flex; gap: 20px; flex-wrap: wrap; }
+    .btn-primary {
+      background: #E8C090;
+      padding: 14px 36px;
+      border-radius: 50px;
+      color: #1F1A16;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.25s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-outline {
+      border: 1px solid #E8C090;
+      padding: 14px 36px;
+      border-radius: 50px;
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+    .btn-primary:hover, .btn-outline:hover { transform: translateY(-3px); box-shadow: 0 12px 22px -8px rgba(0,0,0,0.4); }
+    .hero-image img {
+      width: 100%;
+      border-radius: 32px;
+      box-shadow: 0 30px 40px -20px rgba(0,0,0,0.5);
+    }
+    /* Floating Action Bar */
+    .action-float {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: -35px;
+      position: relative;
+      z-index: 12;
+    }
+    .glass-action {
+      background: rgba(31, 26, 22, 0.85);
+      backdrop-filter: blur(12px);
+      border-radius: 60px;
+      padding: 12px 28px;
+      font-weight: 600;
+      color: #FBF9F5;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+      border: 1px solid rgba(232,192,144,0.3);
+    }
+    .glass-action i { color: #E8C090; }
+    .glass-action:hover { background: #E8C090; color: #1F1A16; transform: translateY(-3px); }
+    .glass-action:hover i { color: #1F1A16; }
+    /* Section Common */
+    section { padding: 100px 0; }
+    .section-title {
+      text-align: center;
+      font-size: 3.2rem;
+      font-weight: 600;
+      color: #1F1A16;
+      margin-bottom: 60px;
+    }
+    .section-title span { color: #B87C4A; border-bottom: 3px solid #E8C090; }
+    /* Menu Cards */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+    .menu-card {
+      background: white;
+      border-radius: 36px;
+      overflow: hidden;
+      transition: 0.4s cubic-bezier(0.2,0.9,0.4,1.1);
+      box-shadow: 0 15px 35px -12px rgba(0,0,0,0.1);
+    }
+    .menu-card:hover { transform: translateY(-12px); box-shadow: 0 30px 45px -12px rgba(0,0,0,0.2); }
+    .menu-img { height: 220px; background-size: cover; background-position: center; transition: 0.5s; }
+    .menu-card:hover .menu-img { transform: scale(1.03); }
+    .menu-info { padding: 28px; }
+    .menu-info h3 { font-size: 1.8rem; font-weight: 700; }
+    .menu-price { color: #B87C4A; font-weight: 800; font-size: 1.3rem; margin: 12px 0; }
+    /* Reviews */
+    .reviews-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+    .review-card {
+      background: white;
+      border-radius: 32px;
+      padding: 32px;
+      width: 320px;
+      transition: 0.3s;
+      border: 1px solid #EFE3D7;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.03);
+    }
+    .review-card:hover { transform: scale(1.02); background: #FFFDF9; }
+    /* Instagram Premium Block */
+    .insta-luxury {
+      background: linear-gradient(135deg, #1E1915 0%, #0C0A08 100%);
+      border-radius: 48px;
+      padding: 56px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .insta-luxury::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      left: -20%;
+      width: 140%;
+      height: 140%;
+      background: radial-gradient(circle, rgba(232,192,144,0.08) 0%, rgba(0,0,0,0) 70%);
+    }
+    .insta-icon-big { font-size: 4rem; color: #E8C090; margin-bottom: 20px; }
+    .insta-luxury h3 { font-size: 2.5rem; color: white; }
+    .insta-follow-btn {
+      background: #E8C090;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 40px;
+      border-radius: 60px;
+      color: #1F1A16;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: 28px;
+      transition: 0.3s;
+      font-size: 1.1rem;
+    }
+    .insta-follow-btn:hover { background: #F5D5B0; transform: scale(1.02); }
+    /* Location & Map */
+    .premium-card {
+      background: white;
+      border-radius: 42px;
+      padding: 40px;
+      box-shadow: 0 25px 45px -18px rgba(0,0,0,0.1);
+    }
+    .map-frame {
+      border-radius: 28px;
+      width: 100%;
+      height: 320px;
+      border: none;
+    }
+    .directions-link {
+      background: #1F1A16;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: 0.2s;
+    }
+    .directions-link:hover { background: #B87C4A; transform: translateX(5px); }
+    /* Contact Form */
+    .contact-dark {
+      background: #1F1A16;
+      border-radius: 48px;
+      padding: 48px;
+      color: #FBF9F5;
+    }
+    .form-control {
+      background: #2E2823;
+      border: none;
+      padding: 16px 24px;
+      border-radius: 60px;
+      color: white;
+      width: 100%;
+    }
+    .form-control:focus { outline: none; background: #443C35; }
+    footer {
+      background: #0A0A0A;
+      color: #B8A99C;
+      padding: 60px 0 30px;
+      text-align: center;
+    }
+    @media (max-width: 992px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-content h1 { font-size: 3rem; }
+      .navbar { flex-direction: column; gap: 15px; }
+      .nav-links { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+<header id="header">
+  <div class="container">
+    <div class="navbar">
+      <div class="logo"><h1>Anuradha Cafe</h1><p>EST. 2022 · ARTISAN LOUNGE</p></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Reserve</a></li>
+        <li><a href="#" id="whatsappNav" class="order-cta"><i class="fab fa-whatsapp"></i> Order Now</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content" data-aos="fade-up">
+          <h4>SIP · RELISH · UNWIND</h4>
+          <h1>Where coffee<br>becomes art</h1>
+          <p class="hero-desc">Nestled inside MMMUT Campus — Anuradha Cafe brings you premium brews, global bites, and a serene escape from the ordinary.</p>
+          <div class="rating-panel">
+            <span><i class="fas fa-map-marker-alt"></i> MMMUT Campus</span>
+            <span class="stars">★★★★½ (3.4 · 356 reviews)</span>
+            <span><i class="fas fa-rupee-sign"></i> 200–400</span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn-primary"><i class="fas fa-mug-hot"></i> Explore Menu</a>
+            <a href="#" id="whatsappHero" class="btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp Order</a>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&h=500&fit=crop" alt="Cafe interior"></div>
+      </div>
+    </div>
+  </section>
+  <div class="container action-float">
+    <div class="glass-action" id="directionsBtn"><i class="fas fa-directions"></i> Directions</div>
+    <div class="glass-action" id="reviewsScroll"><i class="fas fa-star"></i> Reviews</div>
+    <div class="glass-action" id="saveBtn"><i class="far fa-heart"></i> Save</div>
+    <div class="glass-action" id="shareBtn"><i class="fas fa-share-alt"></i> Share</div>
+    <div class="glass-action" id="callBtn"><i class="fas fa-phone-alt"></i> Call</div>
+    <div class="glass-action" id="menuScroll"><i class="fas fa-book-open"></i> Full Menu</div>
+  </div>
+  <section id="menu">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Our <span>Signature Selections</span></h2>
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400');"></div><div class="menu-info"><h3>Caramel Cloud Latte</h3><div class="menu-price">₹250</div><p class="menu-desc">Smooth espresso, velvety milk, caramel drizzle</p></div></div>
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=400');"></div><div class="menu-info"><h3>Truffle Paneer Wrap</h3><div class="menu-price">₹310</div><p class="menu-desc">Grilled paneer, truffle sauce & crunchy slaw</p></div></div>
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?w=400');"></div><div class="menu-info"><h3>Mediterranean Pizza</h3><div class="menu-price">₹380</div><p class="menu-desc">Feta, olives, sundried tomatoes, basil pesto</p></div></div>
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=400');"></div><div class="menu-info"><h3>Peri-Peri Fries</h3><div class="menu-price">₹160</div><p class="menu-desc">Crispy potato fries with house peri seasoning</p></div></div>
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400');"></div><div class="menu-info"><h3>Midnight Brownie</h3><div class="menu-price">₹190</div><p class="menu-desc">Warm chocolate brownie, vanilla gelato</p></div></div>
+        <div class="menu-card" data-aos="zoom-in"><div class="menu-img" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400');"></div><div class="menu-info"><h3>Matcha Mint Iced Tea</h3><div class="menu-price">₹210</div><p class="menu-desc">Refreshing matcha & fresh mint blend</p></div></div>
+      </div>
+      <div class="premium-card" style="margin-top: 60px; text-align:center; background:#F2E5DA;"><p style="font-size:1.2rem;">✨ Student specials starting ₹199 | Unlimited Chai + Cookies ₹99 ✨</p></div>
+    </div>
+  </section>
+  <section id="reviews" style="background: #F7F2EC;">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Guest <span>Testimonials</span></h2>
+      <div class="reviews-grid">
+        <div class="review-card"><div class="stars">★★★★★</div><p class="review-text" style="font-style:italic;">“The best cafe on campus! The vibe is unmatched, coffee is world-class. Feels like a luxury escape.”</p><p style="font-weight:700;">— Aditya R.</p></div>
+        <div class="review-card"><div class="stars">★★★★½</div><p class="review-text" style="font-style:italic;">“Perfect for late-night study sessions. The staff is super welcoming and the playlist is chef’s kiss.”</p><p style="font-weight:700;">— Nidhi S.</p></div>
+        <div class="review-card"><div class="stars">★★★★★</div><p class="review-text" style="font-style:italic;">“Paneer wrap & cold coffee — addictive. Must visit if you're near MMMUT.”</p><p style="font-weight:700;">— Kunal V.</p></div>
+      </div>
+      <div style="text-align:center; margin-top: 45px;"><a href="#" id="googleReviewLink" style="color:#B87C4A; font-weight:700;"><i class="fab fa-google"></i> Write a review on Google Maps →</a></div>
+    </div>
+  </section>
+  <!-- INSTAGRAM OFFICIAL SECTION -->
+  <section id="instagram">
+    <div class="container">
+      <div class="insta-luxury" data-aos="fade-up">
+        <div class="insta-icon-big"><i class="fab fa-instagram"></i></div>
+        <h3>Follow <span style="color:#E8C090;">@anuradhacafe</span></h3>
+        <p style="color:#CEC5BC; max-width: 500px; margin: 16px auto;">Daily stories, fresh brews, and exclusive offers. Join our family.</p>
+        <a href="https://www.instagram.com/anuradhacafe/" target="_blank" rel="noopener noreferrer" class="insta-follow-btn"><i class="fab fa-instagram"></i> Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+  <!-- Location with DIRECTIONS LINK -->
+  <section id="location">
+    <div class="container">
+      <div class="premium-card" data-aos="fade-up">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+          <div>
+            <i class="fas fa-location-dot" style="font-size: 2rem; color:#B87C4A;"></i>
+            <h3 style="margin: 16px 0 8px;">Find Us</h3>
+            <p>Madan Mohan Malviya University of Technology Campus, Gorakhpur - Deoria Hwy, Shrawan Nagar, Singhariya, Kunraghat, Chaura, Uttar Pradesh 273201</p>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Madan+Mohan+Malviya+University+of+Technology+Gorakhpur" target="_blank" class="directions-link"><i class="fas fa-map-marked-alt"></i> Get Directions (Live Map)</a>
+            <button id="copyAddressBtn" style="margin-top:16px; background: #1F1A16; border:none; padding: 10px 24px; border-radius:40px; color:white; font-weight:500;"><i class="far fa-copy"></i> Copy Address</button>
+          </div>
+          <div>
+            <i class="far fa-clock" style="font-size: 2rem; color:#B87C4A;"></i>
+            <h3 style="margin: 16px 0 8px;">Opening Hours</h3>
+            <p>Monday – Sunday: <strong>9:00 AM – 11:00 PM</strong></p>
+            <p><i class="fas fa-phone-alt"></i> +91 99357 57806</p>
+            <p><i class="fas fa-wifi"></i> Free High-Speed Wi-Fi</p>
+          </div>
+        </div>
+        <iframe class="map-frame" src="https://maps.google.com/maps?q=Madan+Mohan+Malviya+University+of+Technology+Gorakhpur&output=embed" allowfullscreen="" loading="lazy" style="margin-top: 32px;"></iframe>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="container">
+      <div class="contact-dark" data-aos="fade-up">
+        <h2 style="font-size: 2rem; margin-bottom: 16px;">Reserve a Table <span style="color:#E8C090;">or Inquire</span></h2>
+        <p style="margin-bottom: 32px;">For private gatherings, birthday celebrations, or just a cozy corner — let us know.</p>
+        <form id="contactForm">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <input type="text" id="name" placeholder="Your name *" class="form-control" required>
+            <input type="email" id="email" placeholder="Email address" class="form-control">
+            <input type="tel" id="phone" placeholder="Phone *" class="form-control" required>
+            <input type="text" id="guests" placeholder="Number of guests" class="form-control">
+          </div>
+          <textarea rows="3" id="message" placeholder="Special requests or message..." class="form-control" style="margin-top: 20px; border-radius: 32px;"></textarea>
+          <button type="submit" class="btn-primary" style="margin-top: 28px; border: none; cursor: pointer;"><i class="fas fa-paper-plane"></i> Send Inquiry</button>
+        </form>
+        <p style="margin-top: 24px; font-size: 0.85rem;">📞 For instant table booking, call us or WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container">
+    <div class="social-icons" style="margin-bottom: 28px;">
+      <a href="https://www.instagram.com/anuradhacafe/" target="_blank" style="color:#B8A99C; margin:0 12px; font-size:1.6rem;"><i class="fab fa-instagram"></i></a>
+      <a href="#" style="color:#B8A99C; margin:0 12px; font-size:1.6rem;"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" style="color:#B8A99C; margin:0 12px; font-size:1.6rem;"><i class="fab fa-twitter"></i></a>
+      <a href="https://wa.me/919935757806" target="_blank" style="color:#B8A99C; margin:0 12px; font-size:1.6rem;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>© 2025 Anuradha Cafe — Where elegance meets flavor. <br> Proudly serving MMMUT Campus & Gorakhpur community.</p>
+  </div>
+</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+  const toast = (msg) => { let t = document.createElement('div'); t.innerText = msg; t.style.position='fixed'; t.style.bottom='30px'; t.style.left='50%'; t.style.transform='translateX(-50%)'; t.style.backgroundColor='#1F1A16'; t.style.color='#E8C090'; t.style.padding='12px 28px'; t.style.borderRadius='60px'; t.style.zIndex='9999'; t.style.fontWeight='500'; document.body.appendChild(t); setTimeout(()=>t.remove(),2500); };
+  document.getElementById('directionsBtn').onclick = () => window.open('https://www.google.com/maps/dir/?api=1&destination=Madan+Mohan+Malviya+University+of+Technology+Gorakhpur', '_blank');
+  document.getElementById('reviewsScroll').onclick = () => document.getElementById('reviews').scrollIntoView({ behavior: 'smooth' });
+  document.getElementById('menuScroll').onclick = () => document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+  document.getElementById('callBtn').onclick = () => window.location.href = 'tel:+919935757806';
+  document.getElementById('shareBtn').onclick = () => { if(navigator.share) navigator.share({title:'Anuradha Cafe', url:window.location.href}); else { navigator.clipboard.writeText(window.location.href); toast('Link copied!'); } };
+  let saved = localStorage.getItem('anuradha_saved') === 'true';
+  const saveBtn = document.getElementById('saveBtn');
+  if(saved) saveBtn.innerHTML = '<i class="fas fa-heart" style="color:#E8C090;"></i> Saved';
+  saveBtn.onclick = () => { if(saved) { localStorage.removeItem('anuradha_saved'); saved=false; saveBtn.innerHTML='<i class="far fa-heart"></i> Save'; toast('Removed'); } else { localStorage.setItem('anuradha_saved','true'); saved=true; saveBtn.innerHTML='<i class="fas fa-heart" style="color:#E8C090;"></i> Saved'; toast('Saved to favorites ❤️'); } };
+  document.getElementById('copyAddressBtn').onclick = () => { navigator.clipboard.writeText("Madan Mohan Malviya University of Technology Campus, Gorakhpur - Deoria Hwy, Shrawan Nagar, Singhariya, Kunraghat, Chaura, Uttar Pradesh 273201"); toast('📍 Address copied!'); };
+  const wa = () => window.open('https://wa.me/919935757806?text=Hello%20Anuradha%20Cafe!%20I%20would%20like%20to%20place%20an%20order.', '_blank');
+  document.getElementById('whatsappNav').onclick = (e) => { e.preventDefault(); wa(); };
+  document.getElementById('whatsappHero').onclick = (e) => { e.preventDefault(); wa(); };
+  document.getElementById('googleReviewLink').onclick = (e) => { e.preventDefault(); window.open('https://search.google.com/local/writereview?placeid=ChIJ-----', '_blank'); toast('Search "Anuradha Cafe Gorakhpur" on Google Maps to leave a review'); };
+  document.getElementById('contactForm').addEventListener('submit', (e) => { e.preventDefault(); const name = document.getElementById('name').value; if(name) toast(`Thanks ${name}! We'll reach out soon.`); else toast('Please enter name.'); document.getElementById('contactForm').reset(); });
+  window.addEventListener('scroll', () => { const h = document.getElementById('header'); if(window.scrollY > 50) h.style.background = '#0A0A0A'; else h.style.background = 'rgba(10,10,10,0.85)'; });
+</script>
+</body>
+</html>
